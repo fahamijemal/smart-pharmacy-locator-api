@@ -32,6 +32,8 @@ async function bootstrap(): Promise<void> {
         env: env.NODE_ENV,
         base: `http://localhost:${port}/api/v1`,
         health: `http://localhost:${port}/health`,
+        docs: `http://localhost:${port}/api-docs`,
+        openapi: `http://localhost:${port}/api-docs.json`,
       },
       `🚀 Smart Pharmacy API listening on port ${port}`
     );
